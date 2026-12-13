@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data Peserta | Entrepreneur Summit 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/peserta.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Navigasi utama">
+      <a class="brand" href="index.html"><span class="brand-mark">ES</span><span>ENTREPRENEUR <b>SUMMIT</b><small>2026 · BUSINESS INNOVATION</small></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks"><a href="index.html">Beranda</a><a href="index.html#tentang">Tentang</a><a href="index.html#jadwal">Jadwal</a><a href="pendaftaran.html">Pendaftaran</a><a class="nav-cta active-cta" href="peserta.html">Data Peserta</a></div>
+    </nav>
+  </header>
+
+  <main class="participants-page section-space">
+    <div class="container">
+      <div class="page-heading participants-heading"><div><p class="eyebrow dark-eyebrow">REGISTRATION MANAGEMENT</p><h1 class="section-title">Data <em>peserta.</em></h1><p class="muted">Kelola peserta yang telah mendaftar dan periksa e-ticket mereka.</p></div><a class="button button-dark" href="pendaftaran.html">＋ Tambah Peserta</a></div>
+      <section class="stats-grid" aria-label="Ringkasan peserta">
+        <article class="stat-card"><span>Total peserta</span><strong id="totalPeserta">0</strong><small>Data tersimpan di browser</small></article>
+        <article class="stat-card"><span>Tiket Regular</span><strong id="totalRegular">0</strong><small>Kategori Regular</small></article>
+        <article class="stat-card"><span>Tiket VIP</span><strong id="totalVip">0</strong><small>Kategori VIP</small></article>
+        <article class="stat-card"><span>Tiket Student</span><strong id="totalStudent">0</strong><small>Kategori Student</small></article>
+      </section>
+      <section class="table-card">
+        <div class="table-heading"><div><h2>Daftar peserta</h2><p>Informasi pendaftaran Entrepreneur Summit 2026.</p></div><div class="search-box"><span>⌕</span><input type="search" id="searchPeserta" placeholder="Cari nama atau kode tiket..." aria-label="Cari peserta"></div></div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Peserta</th><th>Email</th><th>Kategori</th><th>Kode tiket</th><th>Aksi</th></tr></thead>
+            <tbody id="participantTable"><tr><td colspan="5" class="empty-state">Belum ada peserta yang mendaftar.</td></tr></tbody>
+          </table>
+        </div>
+        <p class="small-note table-note"></p>
+      </section>
+    </div>
+  </main>
+
+  <div class="modal" id="ticketModal" aria-hidden="true">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <section class="ticket-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="closeModal" aria-label="Tutup">×</button>
+      <p class="eyebrow dark-eyebrow">DIGITAL ADMISSION PASS</p><h2 id="modalTitle">E-Ticket</h2>
+      <div class="ticket-brand">ENTREPRENEUR <b>SUMMIT 2026</b></div>
+      <div class="ticket-code" id="modalKode">ES-000000</div>
+      <div class="ticket-details" id="modalDetails"></div>
+      <p class="ticket-footer">Tunjukkan kode tiket ini saat registrasi acara.</p>
+      <button class="button button-dark modal-print" id="printTicket" type="button">Cetak Tiket</button>
+    </section>
+  </div>
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand footer-brand" href="index.html"><span class="brand-mark">ES</span><span>ENTREPRENEUR <b>SUMMIT</b><small>2026 · BUSINESS INNOVATION</small></span></a><p>Proyek UAS Pemrograman Web 1 · Universitas Pamulang Kampus Serang</p><span>© 2026 Entrepreneur Summit</span></div></footer>
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Entrepreneur Summit 2026 - Seminar kewirausahaan untuk membangun bisnis masa depan.">
+  <title>Entrepreneur Summit 2026 | Beranda</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Navigasi utama">
+      <a class="brand" href="index.html"><span class="brand-mark">ES</span><span>ENTREPRENEUR <b>SUMMIT</b><small>2026 · BUSINESS INNOVATION</small></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a class="active" href="index.html">Beranda</a>
+        <a href="#tentang">Tentang</a>
+        <a href="#jadwal">Jadwal</a>
+        <a href="pendaftaran.html">Pendaftaran</a>
+        <a class="nav-cta" href="peserta.html">Data Peserta</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <p class="eyebrow"><span></span> FOR THE NEXT GENERATION OF FOUNDERS</p>
+        <h1>Bangun Ide.<br><em>Wujudkan Bisnis.</em></h1>
+        <p class="hero-description">Satu ruang untuk belajar, terhubung, dan menemukan peluang baru dalam dunia kewirausahaan.</p>
+        <div class="hero-actions">
+          <a class="button button-gold" href="pendaftaran.html">Daftar Sekarang <span>↗</span></a>
+          <a class="text-link" href="#tentang">Jelajahi acara <span>↓</span></a>
+        </div>
+        <div class="hero-meta">
+          <div><small>TANGGAL</small><strong>19 Desember 2026</strong></div>
+          <div><small>LOKASI</small><strong>Universitas Pamulang · Kampus Serang</strong></div>
+          <div><small>FORMAT</small><strong>Seminar & Networking</strong></div>
+        </div>
+      </div>
+      <div class="hero-side-note">IDEAS INTO IMPACT · 2026</div>
+    </section>
+
+    <section class="intro-section section-space" id="tentang">
+      <div class="container intro-grid">
+        <div>
+          <p class="eyebrow dark-eyebrow">TENTANG ACARA</p>
+          <h2 class="section-title">Temukan cara baru<br>melihat <em>peluang.</em></h2>
+        </div>
+        <div class="intro-copy">
+          <p>Entrepreneur Summit 2026 merupakan seminar kewirausahaan yang dirancang untuk memperluas wawasan peserta mengenai cara membangun ide bisnis, memahami kebutuhan pasar, dan mengembangkan usaha di era digital.</p>
+          <button class="inline-button" id="detailToggle" type="button" aria-expanded="false">Lihat informasi acara <span>＋</span></button>
+          <div class="detail-panel" id="detailPanel" hidden>
+            <p>Peserta akan mengikuti sesi pemaparan materi, diskusi, dan tanya jawab. Kegiatan ini terbuka untuk mahasiswa serta masyarakat yang tertarik mempelajari kewirausahaan.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="facts-section">
+      <div class="container facts-grid">
+        <article class="fact-card"><span class="fact-icon">◷</span><small>WAKTU</small><strong>08.00 – 13.00 WIB</strong><p>Registrasi dimulai pukul 07.30 WIB</p></article>
+        <article class="fact-card"><span class="fact-icon">⌖</span><small>LOKASI</small><strong>Aula Kampus Serang</strong><p>Universitas Pamulang, Serang</p></article>
+        <article class="fact-card"><span class="fact-icon">✦</span><small>TEMA</small><strong>Start Small, Think Big</strong><p>Membangun bisnis di era digital</p></article>
+      </div>
+    </section>
+
+    <section class="speaker-section section-space">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow dark-eyebrow">INSPIRASI & WAWASAN</p><h2 class="section-title">Sesi bersama <em>praktisi.</em></h2></div>
+          <p class="muted max-copy">Belajar dari pengalaman, strategi, dan sudut pandang yang dapat membuka peluang baru.</p>
+        </div>
+        <div class="speaker-grid">
+          <article class="speaker-card"><div class="speaker-avatar avatar-one">01</div><div class="speaker-info"><small>NARASUMBER 01 · CONTOH</small><h3>Praktisi Kewirausahaan</h3><p>Strategi memulai dan mengembangkan usaha.</p></div></article>
+          <article class="speaker-card"><div class="speaker-avatar avatar-two">02</div><div class="speaker-info"><small>NARASUMBER 02 · CONTOH</small><h3>Digital Business Mentor</h3><p>Peluang bisnis dan pemasaran digital.</p></div></article>
+        </div>
+        <p class="small-note"></p>
+      </div>
+    </section>
+
+    <section class="schedule-section section-space" id="jadwal">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow">RANGKAIAN KEGIATAN</p><h2 class="section-title light-title">Agenda <em>seminar.</em></h2></div>
+          <p class="schedule-caption">Sabtu, 19 Desember 2026<br>08.00 – 13.00 WIB</p>
+        </div>
+        <div class="schedule-list" id="scheduleList">
+          <article class="schedule-item"><time>07.30</time><div><h3>Registrasi Peserta</h3><p>Pemeriksaan kehadiran dan pembagian informasi acara.</p></div><span>01</span></article>
+          <article class="schedule-item"><time>08.00</time><div><h3>Pembukaan</h3><p>Sambutan dan pengenalan rangkaian seminar.</p></div><span>02</span></article>
+          <article class="schedule-item"><time>08.30</time><div><h3>Sesi Materi Kewirausahaan</h3><p>Membangun ide dan memulai bisnis.</p></div><span>03</span></article>
+          <article class="schedule-item"><time>10.00</time><div><h3>Diskusi & Tanya Jawab</h3><p>Berbagi pengalaman dan membahas pertanyaan peserta.</p></div><span>04</span></article>
+          <article class="schedule-item"><time>11.30</time><div><h3>Networking & Penutupan</h3><p>Kesempatan berjejaring dan penutupan kegiatan.</p></div><span>05</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing-cta section-space">
+      <div class="container cta-inner"><div><p class="eyebrow dark-eyebrow">TAKE YOUR FIRST STEP</p><h2 class="section-title">Ide besar dimulai<br>dari <em>satu langkah.</em></h2></div><a class="button button-dark" href="pendaftaran.html">Amankan Tiket <span>↗</span></a></div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand footer-brand" href="index.html"><span class="brand-mark">ES</span><span>ENTREPRENEUR <b>SUMMIT</b><small>2026 · BUSINESS INNOVATION</small></span></a><p>Proyek UAS Pemrograman Web 1 · Universitas Pamulang Kampus Serang</p><span>© 2026 Entrepreneur Summit</span></div></footer>
+</body>
+</html>

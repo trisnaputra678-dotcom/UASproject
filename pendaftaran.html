@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pendaftaran | Entrepreneur Summit 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/pendaftaran.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Navigasi utama">
+      <a class="brand" href="index.html"><span class="brand-mark">ES</span><span>ENTREPRENEUR <b>SUMMIT</b><small>2026 · BUSINESS INNOVATION</small></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks"><a href="index.html">Beranda</a><a href="index.html#tentang">Tentang</a><a href="index.html#jadwal">Jadwal</a><a class="active" href="pendaftaran.html">Pendaftaran</a><a class="nav-cta" href="peserta.html">Data Peserta</a></div>
+    </nav>
+  </header>
+
+  <main class="form-page section-space">
+    <div class="container">
+      <div class="page-heading"><p class="eyebrow dark-eyebrow">JOIN THE SUMMIT</p><h1 class="section-title">Formulir <em>pendaftaran.</em></h1><p class="muted">Lengkapi data berikut untuk melakukan pendaftaran Entrepreneur Summit 2026.</p></div>
+      <div class="form-layout">
+        <section class="form-card">
+          <div class="form-card-heading"><span>01 / DATA PESERTA</span><h2>Informasi pribadi</h2><p>Pastikan data yang kamu masukkan sudah benar.</p></div>
+          <div id="formAlert" class="alert" role="status" aria-live="polite" hidden></div>
+          <form id="registrationForm" novalidate>
+            <div class="form-grid">
+              <div class="form-group full-width"><label for="nama">Nama lengkap *</label><input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap"><small class="field-error" id="namaError"></small></div>
+              <div class="form-group"><label for="nim">NIM *</label><input type="text" id="nim" name="nim" placeholder="Masukkan NIM"><small class="field-error" id="nimError"></small></div>
+              <div class="form-group"><label for="email">Email *</label><input type="email" id="email" name="email" placeholder="nama@email.com"><small class="field-error" id="emailError"></small></div>
+              <div class="form-group"><label for="whatsapp">Nomor WhatsApp *</label><input type="tel" id="whatsapp" name="whatsapp" placeholder="08xxxxxxxxxx"><small class="field-error" id="whatsappError"></small></div>
+              <div class="form-group"><label for="instansi">Universitas / Instansi *</label><input type="text" id="instansi" name="instansi" placeholder="Asal universitas atau instansi"><small class="field-error" id="instansiError"></small></div>
+              <div class="form-group full-width"><label for="kategori">Kategori tiket *</label><select id="kategori" name="kategori"><option value="">Pilih kategori tiket</option><option value="Regular">Regular — Rp25.000</option><option value="VIP">VIP — Rp50.000</option><option value="Student">Student — Rp15.000</option></select><small class="field-error" id="kategoriError"></small></div>
+            </div>
+            <div class="form-bottom"><p class="small-note">* Wajib diisi</p><button type="submit" class="button button-dark submit-button">Kirim Pendaftaran <span>↗</span></button></div>
+          </form>
+        </section>
+        <aside class="ticket-summary">
+          <p class="eyebrow">EVENT DETAILS</p><h2>Entrepreneur<br><em>Summit 2026</em></h2>
+          <div class="summary-line"><span>Tanggal</span><strong>19 Desember 2026</strong></div>
+          <div class="summary-line"><span>Waktu</span><strong>08.00 – 13.00 WIB</strong></div>
+          <div class="summary-line"><span>Lokasi</span><strong>Aula Kampus Serang</strong></div>
+          <div class="ticket-prices"><p>KATEGORI TIKET</p><div><span>Student</span><strong>Rp15.000</strong></div><div><span>Regular</span><strong>Rp25.000</strong></div><div><span>VIP</span><strong>Rp50.000</strong></div></div>
+          <a class="summary-link" href="index.html#jadwal">Lihat jadwal kegiatan ↗</a>
+        </aside>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand footer-brand" href="index.html"><span class="brand-mark">ES</span><span>ENTREPRENEUR <b>SUMMIT</b><small>2026 · BUSINESS INNOVATION</small></span></a><p>Proyek UAS Pemrograman Web 1 · Universitas Pamulang Kampus Serang</p><span>© 2026 Entrepreneur Summit</span></div></footer>
+</body>
+</html>
